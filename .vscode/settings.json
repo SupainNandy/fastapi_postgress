@@ -1,0 +1,20 @@
+{
+  "python.defaultInterpreterPath": "/home/supain/SupainNandy/FastApi_Postgress/venv/bin/python",
+  "python.languageServer": "Pylance",
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.extraPaths": [
+    "/home/supain/SupainNandy/FastApi_Postgress",
+    "/home/supain/SupainNandy/FastApi_Postgress/venv/lib/python3.12/site-packages"
+  ],
+  "python.autoComplete.extraPaths": [
+    "/home/supain/SupainNandy/FastApi_Postgress",
+    "/home/supain/SupainNandy/FastApi_Postgress/venv/lib/python3.12/site-packages"
+  ],
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.quickSuggestions": {
+    "other": "on",
+    "comments": "off",
+    "strings": "on"
+  }
+}
